@@ -1,0 +1,15 @@
+# Large binaries - excluded due to GitHub file size limits
+# These files are available in the running Cursor environment
+
+# Node.js runtime (118 MB) - exceeds GitHub 100MB limit
+exec-daemon/node
+
+# GitHub CLI (53 MB) - exceeds GitHub 50MB recommended size
+exec-daemon/gh
+
+# The webpack bundle is large but under the limit
+# exec-daemon/index.js
+
+# Temporary files
+*.log
+*.tmp
